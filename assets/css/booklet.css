@@ -1,0 +1,107 @@
+/* Booklet booking form. Colors and fonts come from your theme. */
+.booklet-form {
+	box-sizing: border-box;
+	max-width: 760px;
+	margin: 0 auto 2em;
+	padding: 1.5em;
+	border: 1px solid rgba(0, 0, 0, 0.12);
+	border-radius: 6px;
+}
+.booklet-form *,
+.booklet-form *::before,
+.booklet-form *::after {
+	box-sizing: border-box;
+}
+.booklet-form__header {
+	margin-bottom: 1.5em;
+	text-align: center;
+}
+.booklet-form .booklet-form__title {
+	margin: 0 0 0.25em;
+}
+.booklet-form .booklet-form__subtitle {
+	margin: 0;
+	opacity: 0.8;
+}
+.booklet-form__fields {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0 1.25em;
+}
+.booklet-form .booklet-form__field {
+	margin: 0 0 1em;
+}
+.booklet-form__field label {
+	display: block;
+	margin-bottom: 0.35em;
+	font-weight: 600;
+}
+.booklet-form__field input {
+	display: block;
+	width: 100%;
+	min-height: 2.75em;
+	padding: 0.5em 0.75em;
+	font: inherit;
+	color: inherit;
+	background: #fff;
+	border: 1px solid rgba(0, 0, 0, 0.3);
+	border-radius: 4px;
+}
+.booklet-form__field input:focus {
+	outline: 2px solid currentColor;
+	outline-offset: 1px;
+}
+.booklet-form__field input[aria-invalid="true"] {
+	border-color: #d63638;
+}
+.booklet-form .booklet-form__actions {
+	margin: 0.5em 0 0;
+	text-align: center;
+}
+.booklet-form__button {
+	cursor: pointer;
+}
+.booklet-form__notice {
+	margin: 0 0 1.5em;
+	padding: 0.75em 1em;
+	border-left: 4px solid;
+	border-radius: 4px;
+}
+.booklet-form__notice p,
+.booklet-form__notice ul {
+	margin: 0;
+}
+.booklet-form__notice ul {
+	margin-top: 0.35em;
+	padding-left: 1.25em;
+}
+.booklet-form__notice--success {
+	border-color: #00a32a;
+	background: #edfaef;
+	color: #1d2327;
+}
+.booklet-form__notice--error {
+	border-color: #d63638;
+	background: #fcf0f1;
+	color: #1d2327;
+}
+/* Hidden from people; spam bots fill it in. */
+.booklet-form .booklet-form__hp {
+	position: absolute !important;
+	left: -9999px !important;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+@media (max-width: 600px) {
+	.booklet-form {
+		padding: 1em;
+	}
+	.booklet-form__fields {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+.booklet-form__optional {
+	font-weight: 400;
+	opacity: 0.75;
+}

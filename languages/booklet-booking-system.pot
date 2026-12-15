@@ -1,0 +1,411 @@
+# Copyright (C) 2026 ThemeAtelier
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Booklet – Restaurant Table Booking Form 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/booklet-booking-system\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-14T11:10:48+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: booklet-booking-system\n"
+
+#. Plugin Name of the plugin
+#: booklet-booking-system.php
+msgid "Booklet – Restaurant Table Booking Form"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: booklet-booking-system.php
+msgid "https://wordpress.org/plugins/booklet-booking-system/"
+msgstr ""
+
+#. Description of the plugin
+#: booklet-booking-system.php
+msgid "A simple table booking form for restaurants and cafés. Guests send a request, you approve it, and they get a confirmation email."
+msgstr ""
+
+#. Author of the plugin
+#: booklet-booking-system.php
+msgid "ThemeAtelier"
+msgstr ""
+
+#. Author URI of the plugin
+#: booklet-booking-system.php
+msgid "https://themeatelier.net/"
+msgstr ""
+
+#: includes/admin.php:14
+msgid "Booking details"
+msgstr ""
+
+#: includes/admin.php:72
+msgid "Click “Approve” to confirm this booking. The guest will get a confirmation email."
+msgstr ""
+
+#: includes/admin.php:127
+#: includes/functions.php:56
+msgid "Name"
+msgstr ""
+
+#: includes/admin.php:128
+msgid "Booking date"
+msgstr ""
+
+#: includes/admin.php:129
+#: includes/functions.php:46
+msgid "Guests"
+msgstr ""
+
+#: includes/admin.php:130
+#: includes/functions.php:66
+msgid "Phone"
+msgstr ""
+
+#: includes/admin.php:131
+#: includes/functions.php:61
+msgid "Email"
+msgstr ""
+
+#: includes/admin.php:132
+msgid "Status"
+msgstr ""
+
+#: includes/admin.php:133
+msgid "Received"
+msgstr ""
+
+#. translators: %s: table.
+#: includes/admin.php:151
+#, php-format
+msgid "Table: %s"
+msgstr ""
+
+#: includes/admin.php:169
+msgid "Approved"
+msgstr ""
+
+#: includes/admin.php:171
+msgid "Awaiting approval"
+msgstr ""
+
+#: includes/admin.php:200
+msgid "Approve"
+msgstr ""
+
+#: includes/admin.php:213
+#: includes/post-type.php:34
+msgid "Booking approved."
+msgstr ""
+
+#: includes/admin.php:217
+msgid "A confirmation email was sent to the guest."
+msgstr ""
+
+#: includes/admin.php:219
+msgid "The confirmation email could not be sent. Please check that your site can send email, or contact the guest yourself."
+msgstr ""
+
+#: includes/admin.php:221
+msgid "No confirmation email was sent because the booking has no valid email address."
+msgstr ""
+
+#: includes/admin.php:227
+#: includes/admin.php:228
+#: includes/post-type.php:35
+msgid "Booking updated."
+msgstr ""
+
+#: includes/admin.php:230
+#: includes/admin.php:231
+#: includes/admin.php:232
+msgid "Booking saved."
+msgstr ""
+
+#. translators: %s: number of bookings.
+#: includes/admin.php:248
+#, php-format
+msgid "%s booking updated."
+msgid_plural "%s bookings updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of bookings.
+#: includes/admin.php:250
+#, php-format
+msgid "%s booking not updated, somebody is editing it."
+msgid_plural "%s bookings not updated, somebody is editing them."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of bookings.
+#: includes/admin.php:252
+#, php-format
+msgid "%s booking permanently deleted."
+msgid_plural "%s bookings permanently deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of bookings.
+#: includes/admin.php:254
+#, php-format
+msgid "%s booking moved to the Trash."
+msgid_plural "%s bookings moved to the Trash."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of bookings.
+#: includes/admin.php:256
+#, php-format
+msgid "%s booking restored from the Trash."
+msgid_plural "%s bookings restored from the Trash."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/form.php:60
+msgid "The form had expired. Please check your details and send it again."
+msgstr ""
+
+#. translators: %s: field name, such as "Phone".
+#: includes/form.php:65
+#, php-format
+msgid "Please fill in: %s."
+msgstr ""
+
+#: includes/form.php:72
+msgid "Please choose a valid date."
+msgstr ""
+
+#: includes/form.php:74
+msgid "Please choose a date that is not in the past."
+msgstr ""
+
+#: includes/form.php:79
+msgid "Please choose a valid time."
+msgstr ""
+
+#: includes/form.php:81
+msgid "Please choose a time that is not in the past."
+msgstr ""
+
+#: includes/form.php:85
+msgid "Please enter the number of guests."
+msgstr ""
+
+#: includes/form.php:89
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/form.php:119
+msgid "Sorry, your booking could not be saved. Please try again."
+msgstr ""
+
+#: includes/form.php:181
+#: includes/settings.php:89
+msgid "Restaurant Booking Form"
+msgstr ""
+
+#: includes/form.php:199
+msgid "Thank you! Your booking request has been sent. We will email you when it is confirmed."
+msgstr ""
+
+#: includes/form.php:204
+msgid "Your booking was not sent yet:"
+msgstr ""
+
+#: includes/form.php:258
+msgid "(optional)"
+msgstr ""
+
+#: includes/form.php:271
+msgid "Leave this field empty"
+msgstr ""
+
+#: includes/form.php:275
+msgid "Send booking request"
+msgstr ""
+
+#: includes/functions.php:36
+msgid "Date"
+msgstr ""
+
+#: includes/functions.php:41
+msgid "Time"
+msgstr ""
+
+#: includes/functions.php:51
+msgid "Table"
+msgstr ""
+
+#: includes/functions.php:71
+msgid "Address"
+msgstr ""
+
+#. translators: 1: guest name, 2: site name.
+#: includes/mail.php:67
+#, php-format
+msgid "New booking request from %1$s – %2$s"
+msgstr ""
+
+#: includes/mail.php:68
+msgid "You have a new booking request:"
+msgstr ""
+
+#: includes/mail.php:70
+msgid "To confirm it, open the booking and click “Approve”. The guest will then get a confirmation email."
+msgstr ""
+
+#. translators: %s: site name.
+#: includes/mail.php:104
+#, php-format
+msgid "Your booking at %s is confirmed"
+msgstr ""
+
+#. translators: %s: guest name.
+#: includes/mail.php:106
+#, php-format
+msgid "Hello %s,"
+msgstr ""
+
+#: includes/mail.php:107
+msgid "Your booking is confirmed:"
+msgstr ""
+
+#: includes/mail.php:109
+msgid "Thank you, we look forward to seeing you."
+msgstr ""
+
+#: includes/post-type.php:21
+#: includes/post-type.php:23
+#: includes/settings.php:47
+#: includes/settings.php:232
+msgid "Bookings"
+msgstr ""
+
+#: includes/post-type.php:22
+#: includes/post-type.php:24
+msgid "Booking"
+msgstr ""
+
+#: includes/post-type.php:25
+#: includes/post-type.php:26
+msgid "Add Booking"
+msgstr ""
+
+#: includes/post-type.php:27
+msgid "New Booking"
+msgstr ""
+
+#: includes/post-type.php:28
+msgid "Edit Booking"
+msgstr ""
+
+#: includes/post-type.php:29
+msgid "View Booking"
+msgstr ""
+
+#: includes/post-type.php:30
+msgid "All Bookings"
+msgstr ""
+
+#: includes/post-type.php:31
+msgid "Search Bookings"
+msgstr ""
+
+#: includes/post-type.php:32
+msgid "No bookings yet. Add the [booklet-form] shortcode to a page to start taking bookings."
+msgstr ""
+
+#: includes/post-type.php:33
+msgid "No bookings found in Trash."
+msgstr ""
+
+#: includes/post-type.php:36
+msgid "Filter bookings list"
+msgstr ""
+
+#: includes/post-type.php:37
+msgid "Bookings list navigation"
+msgstr ""
+
+#: includes/post-type.php:38
+msgid "Bookings list"
+msgstr ""
+
+#: includes/settings.php:46
+#: includes/settings.php:59
+msgid "Settings"
+msgstr ""
+
+#: includes/settings.php:58
+#: includes/settings.php:214
+msgid "Booklet Settings"
+msgstr ""
+
+#: includes/settings.php:80
+msgid "Booking form"
+msgstr ""
+
+#: includes/settings.php:83
+msgid "Form title"
+msgstr ""
+
+#: includes/settings.php:94
+msgid "Form subtitle"
+msgstr ""
+
+#: includes/settings.php:100
+msgid "Optional, for example your opening hours"
+msgstr ""
+
+#: includes/settings.php:104
+msgid "Emails"
+msgstr ""
+
+#: includes/settings.php:107
+#: includes/settings.php:146
+msgid "Send new booking requests to"
+msgstr ""
+
+#: includes/settings.php:114
+msgid "Leave empty to use the site’s admin email address."
+msgstr ""
+
+#: includes/settings.php:119
+#: includes/settings.php:147
+msgid "Send emails from"
+msgstr ""
+
+#: includes/settings.php:126
+msgid "Use an address at your own domain, or leave empty to use the WordPress default. Addresses at other domains (such as Gmail) often end up in spam."
+msgstr ""
+
+#. translators: %s: setting name.
+#: includes/settings.php:153
+#, php-format
+msgid "“%s” is not a valid email address, so it was not saved."
+msgstr ""
+
+#: includes/settings.php:165
+msgid "You get an email for each new booking request. When you approve a booking, the guest gets a confirmation email."
+msgstr ""
+
+#: includes/settings.php:217
+msgid "Show the booking form"
+msgstr ""
+
+#. translators: %s: shortcode.
+#: includes/settings.php:222
+#, php-format
+msgid "Add this shortcode to any page or post (in the block editor, use a Shortcode block): %s"
+msgstr ""
+
+#. translators: %s: link to the bookings list.
+#: includes/settings.php:231
+#, php-format
+msgid "Booking requests appear under %s. Open one and click “Approve” to confirm it."
+msgstr ""
